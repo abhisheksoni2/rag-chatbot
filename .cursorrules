@@ -1,0 +1,5 @@
+- Prefer Agno/FastAPI built-ins
+- No raw dicts; always Pydantic models
+- Streaming must be async-safe
+- Tests must use real files; no mocks in integration
+- Minimal abstractions only when testability requires it
